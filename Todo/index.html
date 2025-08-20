@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo</title>
+</head>
+<body>
+    <h1>Welcome to MY To Do Wapp</h1>
+    
+        
+    <input type="text" id="todoInput" placeholder="Add a new todo">
+    <button id="addTodoButton" onclick="addTask();">Add Todo</button>
+    <div id="todoList"></div>
+    </div>
+<script>
+    var todos = [];
+    function addTask(){
+   var val= document.getElementById("todoInput").value;
+   console.log(val);
+   var del='<button onclick="this.parentElement.remove();">Delete</button>';
+   document.getElementById("todoList").innerHTML += "<div class='deltodo'>" + val + del+"</div>";
+   document.getElementById("todoInput").value = "";
+
+    }
+    </script>deldozz
+</body>
+</html>

@@ -1,0 +1,13 @@
+body{
+display: flex;
+background-color: green;
+}
+button{
+    background: yellow;
+    color: green;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 10px 20px;
+    font-weight: bold;
+  
+}

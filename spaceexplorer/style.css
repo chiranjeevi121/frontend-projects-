@@ -1,0 +1,32 @@
+body{
+   
+    color: rgb(175, 226, 219);
+    text-align: center;
+    margin: 0px;
+}
+#main-cont{
+ background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXFkejA3ZmJicWgxbmU0bDMweGd0dml2bmoxd21xbzFhc2I4NGgxNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/D35fOVm9gSQ91icJeR/giphy.gif");
+    background-size: cover;
+    padding-bottom: 40px;
+}
+#main-logo{
+    width: 100px;
+    margin-top: 10px;
+}
+.orbitron-font {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:400px;
+  font-style: normal;
+}
+.underline{
+    border-bottom: 5px solid white;
+}
+.btn{
+    padding: 10px 20px;
+    background-color: rgb(86, 199, 207);
+    border: none;
+}
+.title{
+    text-shadow: 0px opx 4px black;
+}
